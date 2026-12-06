@@ -1,0 +1,22 @@
+:root{--wet-green:#10b981;--wet-green-dark:#047857;--wet-green-light:#d1fae5;--dry-blue:#2563eb;--dry-blue-dark:#1d4ed8;--dry-blue-light:#dbeafe;--hazard-red:#ef4444;--hazard-red-dark:#b91c1c;--hazard-red-light:#fee2e2}
+body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background-color:#f1f5f9;color:#1e293b;min-height:100vh}
+.badge-wet{background-color:var(--wet-green-light);color:var(--wet-green-dark);border:1px solid #a7f3d0}
+.badge-dry{background-color:var(--dry-blue-light);color:var(--dry-blue-dark);border:1px solid #bfdbfe}
+.badge-hazard{background-color:var(--hazard-red-light);color:var(--hazard-red-dark);border:1px solid #fecaca}
+.badge-pending{background-color:#fef3c7;color:#b45309;border:1px solid #fde68a}
+.badge-assigned{background-color:#e0e7ff;color:#4338ca;border:1px solid #c7d2fe}
+.badge-resolved{background-color:#d1fae5;color:#065f46;border:1px solid #a7f3d0}
+.waste-radio-card{cursor:pointer;border:2px solid #e2e8f0;border-radius:.75rem;padding:1rem;transition:all .2s ease}
+.waste-radio-card:hover{border-color:#cbd5e1;background-color:#f8fafc}
+.waste-radio-card.active-wet{border-color:var(--wet-green);background-color:var(--wet-green-light)}
+.waste-radio-card.active-dry{border-color:var(--dry-blue);background-color:var(--dry-blue-light)}
+.waste-radio-card.active-hazard{border-color:var(--hazard-red);background-color:var(--hazard-red-light)}
+.step-item{position:relative;display:flex;flex-direction:column;align-items:center;flex:1}
+.step-item:not(:last-child)::after{content:'';position:absolute;top:20px;left:50%;width:100%;height:3px;background-color:#e2e8f0;z-index:1}
+.step-item.completed:not(:last-child)::after{background-color:#10b981}
+.step-circle{width:40px;height:40px;border-radius:50%;background-color:#e2e8f0;color:#64748b;display:flex;align-items:center;justify-content:center;font-weight:600;z-index:2;transition:all .3s ease}
+.step-item.completed .step-circle{background-color:#10b981;color:#fff}
+.step-item.active .step-circle{background-color:#2563eb;color:#fff;box-shadow:0 0 0 4px #bfdbfe}
+.custom-modal-backdrop{background-color:rgba(15,23,42,.65);backdrop-filter:blur(4px)}
+@media print{body{background-color:#fff!important;color:#000!important}.no-print{display:none!important}.print-only{display:block!important}}
+.print-only{display:none}
