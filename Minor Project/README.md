@@ -2,23 +2,6 @@
 
 **Live Website:** [https://swachh-acropolis.vercel.app](https://swachh-acropolis.vercel.app)
 
-**Institution:** Acropolis Institute of Technology & Research, Indore  
-**Department:** Department of Computer Science and Engineering  
-**Supervised by:** Prof. Prateek Shah  
-**Session:** 2026–2027  
-
----
-
-## 👥 Project Team Members
-| Roll No. | Name | Role |
-| :--- | :--- | :--- |
-| **0827CS241147** | Mayank Jaroliya | Frontend & Logic Integration |
-| **0827CS241164** | Nikhil Joshi | Complaint Management & Reporting |
-| **0827CS241139** | Madhav Sharma | Segregation Guide & Database Design |
-| **0827CS241153** | Mohd Uves | System Architecture & Testing |
-
----
-
 ## ✨ Key Features
 - **3-Bin Campus Waste Reporting:** Submit complaints categorized by **Wet (Green)**, **Dry (Blue)**, and **Hazardous (Red)** bins with campus location, urgency, and client-side compressed photo uploads.
 - **Role-Based Authentication:** Real username/email login and resident registration backed by **MongoDB Atlas**, `scrypt` password hashing, and signed `HttpOnly` JWT cookies (`resident`, `collector`, `admin`).
